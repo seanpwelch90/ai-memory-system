@@ -1,0 +1,8 @@
+# Core (required)
+sqlite3 (stdlib)
+
+# Optional: for semantic embeddings
+sentence-transformers>=2.2.0
+
+# Optional: for vector search acceleration
+sqlite-vec>=0.1.0
