@@ -137,10 +137,10 @@ def _load_vec_ext(conn: sqlite3.Connection) -> bool:
 # Keyword-based tagging (cheap, explainable). Intended for broad domain buckets.
 DOMAIN_KEYWORDS: dict[str, list[str]] = {
     "work": ["job", "career", "meeting", "project", "deadline", "colleague"],
-    "family": ["wife", "cassandra", "kid", "child", "parent", "vacation together"],
+    "family": ["wife", "kid", "child", "parent", "vacation together"],
     "health": ["doctor", "appointment", "medical", "prescription", "lab", "fasting"],
     "finance": ["money", "payment", "subscription", "fsa", "insurance", "geico"],
-    "travel": ["flight", "hotel", "trip", "airport", "reynolds calendar"],
+    "travel": ["flight", "hotel", "trip", "airport"],
     "home": ["house", "repair", "maintenance", "gutter", "fan", "amazon delivery"],
     "govhub": ["ticket", "gh-", "plane", "sprint", "backend", "mobile", "web"],
     "personal": ["hobby", "book", "reading", "podcast"],
@@ -263,7 +263,7 @@ _PROJECT_WORDS = {
     "himalaya", "icalpal", "rem cli", "home assistant",
 }
 _PERSON_PATTERNS = [
-    r"\b(Sean|wife|Reynolds|Jarvis)\b",
+    r"\b(Sean|wife|Jarvis)\b",
 ]
 
 def _extract_entities_basic(text: str) -> list[dict]:
